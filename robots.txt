@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://columbusohtrees.com/sitemap.xml
